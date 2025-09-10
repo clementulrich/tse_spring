@@ -16,10 +16,10 @@ public class ZooTest {
 	@Test
 	public void testToString() {
 		
-		Assertions.assertTrue(zoo.toString().contains("Dog instance"));
+		Assertions.assertTrue(zoo.toString().contains("Eagle instance"));
 		
-		Assertions.assertTrue(zoo.toString().contains("Cat instance"));
+		Assertions.assertTrue(zoo.toString().contains("Tiger instance"));
 		
-		Assertions.assertTrue(zoo.toString().contains("Owl instance"));
+		Assertions.assertTrue(zoo.toString().contains("Wolf instance"));
 	}
 }
